@@ -156,4 +156,4 @@ Kalau template ini membantumu, bintang (⭐) di repo sangat dihargai.
 
 Template ini gratis dan open source. Kalau terbantu dan mau traktir kopi, boleh scan QRIS ini. Terima kasih!
 
-![Donasi QRIS](assets/donasi-qris.png)
+![Donasi QRIS](assets/donasi-qris.jpg)
